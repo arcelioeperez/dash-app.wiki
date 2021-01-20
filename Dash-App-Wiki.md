@@ -1,8 +1,8 @@
 # Welcome to the dash-app wiki!  
 Index:  
-[What was this project about?](#What)  
-[Things I learned](#Things)  
-[Moving Forward](#Moving)  
+[What was this project about?](#What was this project about?)  
+[Things I learned](#Things I learned)  
+[Moving Forward](#Moving Forward)  
 
 # What was this project about?  
 
@@ -12,4 +12,4 @@ Index:
 
 
 
-Moving Forward  
+# Moving Forward  

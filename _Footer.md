@@ -1,1 +1,1 @@
-More information [README](https://github.com/arcelioeperez/dash-app/blob/gh-pages/README.md)  
+Information on the files, how to run, troubleshooting: [README](https://github.com/arcelioeperez/dash-app/blob/gh-pages/README.md) | [GitHub Website](https://arcelioeperez.github.io/dash-app/)  

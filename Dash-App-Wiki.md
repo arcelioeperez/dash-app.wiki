@@ -15,4 +15,5 @@ To be able to improve my skills after the master's degree was very important as 
 I appreciate the feedback from The GreatFull Plate. I also appreciate the opportunity of being an intern at this non-profit; everything I learned will help me in the future in any company that I decide to work for.  
 
 # Moving Forward  
+
 To be completed ... 

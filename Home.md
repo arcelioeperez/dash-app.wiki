@@ -1,4 +1,4 @@
-# Dash App wiki pages  
+# dash-app Wiki  
 
 **Welcome to the dash-app Wiki**  
 

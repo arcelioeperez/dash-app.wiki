@@ -5,7 +5,7 @@
 [Moving Forward](#moving-forward)  
 
 # What was this project about?  
-This project was an opportunity to show what I learned in the Master's of Business Analytics at William and Mary. The GreatFull Plate gave me the opportunity to better my skills and continue to grow.  
+This project was an opportunity to show what I learned in the Master's in Business Analytics at William and Mary. The GreatFull Plate gave me the opportunity to improve my skills and continue to learn.  
 
 # Things I learned  
 I learned data analysis, data cleaning, and data modeling. Furthermore, I became more proficient in Python and building dashboards with libraries that I had used and also libraries that were new to me.  

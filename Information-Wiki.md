@@ -16,4 +16,6 @@ I appreciate the feedback from The GreatFull Plate. I also appreciate the opport
 
 # Moving Forward  
 
-To be completed ... 
+The internship/volunteer opportunity duration was September 30th, 2020 to May 30th, 2021. However, due to my reason to return to Panama to work, I decided to end the internship on February 11th, 2021. It has been an incredible experience to improve my knowledge of everything I learned in the MSBA program and also learn new skills in data visualization. Thank you to everyone at The GreatFull Plate for your help.  
+
+As previously mentioned, I will move back to Panama and work in data analytics. I will apply all the skills acquired in the MSBA program and in the internship/volunteer opportunity at The GreatFull Plate.  
